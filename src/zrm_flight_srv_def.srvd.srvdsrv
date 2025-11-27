@@ -1,0 +1,4 @@
+@EndUserText.label: 'Flight Service Defintion'
+define service ZRM_FLIGHT_SRV_DEF {
+  expose ZRM_FLIGHT_ENTITY;
+}
